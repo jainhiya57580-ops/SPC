@@ -1,0 +1,30 @@
+#include <stdio.h>
+int main()
+{
+    int i, j;
+    // (a) Left-aligned triangle
+    printf("Left-aligned Triangle:\n");
+    for (i = 1; i <= 5; i++)
+    {
+        for (j = 1; j <= i; j++)
+        {
+            printf("* ");
+        }
+        printf("\n");
+    }
+    // (b) Right-aligned triangle
+    printf("\nRight-aligned Triangle:\n");
+    for (i = 1; i <= 5; i++)
+    {
+        for (j = 1; j <= 5 - i; j++)
+        {
+            printf("  ");
+        }
+        for (j = 1; j <= i; j++)
+        {
+            printf("* ");
+        }
+        printf("\n");
+    }
+    return 0;
+}
