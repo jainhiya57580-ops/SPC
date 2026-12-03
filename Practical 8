@@ -1,0 +1,17 @@
+#include <stdio.h>
+int main()
+{
+    int a = 10, b = 20, c = 15;
+    int largest;
+    // Using ternary operator
+    largest = (a > b) ? ((a > c) ? a : c) : ((b > c) ? b : c);
+    printf("Largest number = %d\n", largest);
+    // Type casting
+    int x = 10;
+    float y = 3.5;
+    float result1 = x + y;           // Implicit conversion
+    int result2 = (int)y;            // Explicit conversion
+    printf("Implicit conversion = %.2f\n", result1);
+    printf("Explicit conversion = %d\n", result2);
+    return 0;
+}
