@@ -1,0 +1,15 @@
+#include <stdio.h>
+int main()
+{
+    int age = 18;
+    float marks = 85.5;
+    const float PI = 3.14;
+    printf("Age = %d\n", age);
+    printf("Marks = %.2f\n", marks);
+    printf("Value of PI = %.2f\n", PI);
+    {
+        int number = 10;
+        printf("Local variable = %d\n", number);
+    }
+    return 0;
+}
