@@ -1,0 +1,12 @@
+#include <stdio.h>
+#define PI 3.14
+#define RADIUS 5
+int main()
+{
+    // Calculate area of circle
+    float area;
+    area = PI * RADIUS * RADIUS;
+    printf("Radius = %d\n", RADIUS);
+    printf("Area of Circle = %.2f", area);
+    return 0;
+}
